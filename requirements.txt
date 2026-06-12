@@ -1,0 +1,15 @@
+aiohttp
+chat_exporter
+colorama
+discord.py
+httpx
+jishaku
+motor
+Pillow
+psutil
+pyfiglet
+pymongo
+python-dotenv
+pytz
+requests
+wavelink
